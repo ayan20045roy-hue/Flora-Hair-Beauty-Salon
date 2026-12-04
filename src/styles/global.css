@@ -107,13 +107,13 @@
   0% {
     stroke-dashoffset: 24;
   }
-  85%, 100% {
+  100% {
     stroke-dashoffset: -102;
   }
 }
 
 .animate-border-runner {
-  animation: borderRunner 4.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation: borderRunner 2.5s linear infinite;
 }
 
 .animate-fade-in {

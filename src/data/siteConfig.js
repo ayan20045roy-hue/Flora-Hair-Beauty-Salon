@@ -690,7 +690,7 @@ export const siteConfig = {
       { days: 'Monday', hours: 'By Bridal Appointment' },
     ],
     socialLinks: [
-      { name: 'Instagram', href: 'https://instagram.com', handle: '@florahairbeautysalon' },
+      { name: 'Instagram', href: 'https://www.instagram.com/florahairbeauty', handle: '@florahairbeauty' },
       { name: 'Facebook', href: 'https://facebook.com', handle: 'Flora Hair & Beauty Salon' },
       { name: 'YouTube', href: 'https://youtube.com', handle: 'Flora Salon Serampore' },
     ],
