@@ -5,7 +5,7 @@ import { siteConfig } from '../data/siteConfig';
  * and brand name from siteConfig.js.
  */
 export function getWhatsAppBookingUrl(serviceName = '', note = '') {
-  const brandName = siteConfig?.brand?.name || 'Veloura';
+  const brandName = siteConfig?.brand?.legalName || siteConfig?.brand?.name || 'Flora Hair & Beauty Salon';
   const rawNumber = String(siteConfig?.contact?.whatsappNumber || '').replace(/\D/g, '');
 
   const lines = [

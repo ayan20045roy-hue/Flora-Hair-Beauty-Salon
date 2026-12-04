@@ -679,11 +679,11 @@ export const siteConfig = {
       '2nd Floor, Sweetyplaza building, Right Turn, 1, Rajendra Bag Rd, beside old 3 no.Busstand, Serampore, West Bengal 712201, India',
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=Flora+Hair+%26+Beauty+Salon+Sweetyplaza+building+Rajendra+Bag+Rd+Serampore+West+Bengal+712201',
-    phoneDisplay: '+91 98765 43210',
-    phoneHref: 'tel:+919876543210',
+    phoneDisplay: '+91 90517 12295',
+    phoneHref: 'tel:+919051712295',
     email: 'contact@florahairbeautysalon.in',
-    // Digits only with country code for WhatsApp wa.me links (replace with official salon WhatsApp number)
-    whatsappNumber: '919876543210',
+    // Digits only with country code for WhatsApp wa.me links
+    whatsappNumber: '919051712295',
     whatsappCtaLabel: 'Chat on WhatsApp',
     openingHours: [
       { days: 'Tue – Sun', hours: '10:00 AM – 8:30 PM' },
