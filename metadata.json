@@ -1,0 +1,6 @@
+{
+  "name": "Veloura Luxury Salon",
+  "description": "Luxury beauty salon and studio offering hair care, skincare, nail artistry, and bridal makeup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
