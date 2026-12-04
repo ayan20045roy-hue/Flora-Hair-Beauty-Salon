@@ -38,20 +38,19 @@ export default function Navbar({ currentPath = '/', onNavigate }) {
         <a
           href="/"
           onClick={(e) => handleLinkClick(e, '/')}
-          className="font-display text-xl sm:text-2xl font-bold tracking-tight text-white whitespace-nowrap shrink-0 flex items-center gap-2 hover:text-[#F28B19] transition-colors duration-200"
+          className="font-display text-xl sm:text-2xl font-bold tracking-tight text-white whitespace-nowrap shrink-0 flex items-center gap-2.5 hover:text-[#F28B19] transition-colors duration-200"
           aria-label={`${brandName} Home`}
         >
-          {siteConfig?.assets?.logoImage ? (
+          {siteConfig?.assets?.logoImage && (
             <img
               src={siteConfig.assets.logoImage}
               alt={siteConfig.assets.logoAlt || brandName}
-              width={120}
-              height={32}
-              className="h-8 w-auto object-contain"
+              width={40}
+              height={40}
+              className="h-9 w-9 sm:h-10 sm:w-10 rounded-xl object-cover border border-[#292A33] shrink-0"
             />
-          ) : (
-            <span>{brandName}</span>
           )}
+          <span>{brandName}</span>
         </a>
 
         {/* Zone 2: Centered Concise Single-Line Nav Links */}

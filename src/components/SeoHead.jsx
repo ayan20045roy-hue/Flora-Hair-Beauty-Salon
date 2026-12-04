@@ -120,6 +120,9 @@ export default function SeoHead({ currentPath = '/', isNotFound = false }) {
         telephone: contact.phoneDisplay || undefined,
         email: contact.email || undefined,
         priceRange: seo.schema?.priceRange || undefined,
+        logo: siteConfig?.assets?.logoImage
+          ? `${origin}${siteConfig.assets.logoImage}`
+          : undefined,
         image: seo.ogImage ? `${origin}${seo.ogImage}` : undefined,
         address: seo.schema?.address
           ? {

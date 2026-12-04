@@ -26,11 +26,11 @@ export const siteConfig = {
   // 2. LOGO & FAVICON PATHS
   // --------------------------------------------------------------------------
   assets: {
-    favicon: '/favicon.svg',
-    logoAlt: 'Flora Hair & Beauty Salon',
-    // Set logoImage to an image path (e.g. '/favicon.svg') to render an
-    // image logo instead of the typographic wordmark, or keep null for text.
-    logoImage: null,
+    favicon: '/assets/aistudio/image_24fd5933.png',
+    logoAlt: 'Flora Hair & Beauty Salon Logo',
+    // Set logoImage to an image path (e.g. '/assets/aistudio/image_24fd5933.png')
+    // or keep null for wordmark only.
+    logoImage: '/assets/aistudio/image_24fd5933.png',
   },
 
   // --------------------------------------------------------------------------

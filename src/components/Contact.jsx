@@ -121,12 +121,24 @@ export default function Contact({ preselectedService }) {
           {/* Left Column: Studio Info */}
           <div className="lg:col-span-5 space-y-6">
             <div className="space-y-3">
-              <h2
-                id="contact-heading"
-                className="font-display font-bold text-3xl sm:text-4xl text-white"
-              >
-                {brand.legalName || brand.name || 'Flora Hair & Beauty Salon'}
-              </h2>
+              <div className="flex items-center gap-3.5">
+                {siteConfig?.assets?.logoImage && (
+                  <img
+                    src={siteConfig.assets.logoImage}
+                    alt={siteConfig.assets.logoAlt || brand.legalName || brand.name}
+                    width={52}
+                    height={52}
+                    loading="lazy"
+                    className="w-12 h-12 sm:w-13 sm:h-13 rounded-xl object-cover border border-[#292A33] shrink-0"
+                  />
+                )}
+                <h2
+                  id="contact-heading"
+                  className="font-display font-bold text-2xl sm:text-3xl text-white"
+                >
+                  {brand.legalName || brand.name || 'Flora Hair & Beauty Salon'}
+                </h2>
+              </div>
               <p className="text-xs sm:text-sm text-[#D1D1DA] leading-relaxed max-w-sm">
                 {brand.shortDescription}
               </p>
